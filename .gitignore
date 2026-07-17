@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# İndirilen dosyalar
+downloads/*
+!downloads/.gitkeep
+
+# OS / editör
+.DS_Store
+.vscode/
+.idea/
+
+# Ortam değişkenleri
+.env
